@@ -67,6 +67,7 @@ export const completedMarathons = {
   西安: { date: "2026.10.18", time: "02:58:22", tag: "⏱️" },
   杭州: { date: "2026.11.01", time: "03:09:23" },
   长沙: { date: "2026.11.15", time: "03:14:30" },
+  上海: { date: "2026.12.06", time: "03:19:33" },
 };
 
 // 头部成绩卡的数据；各项可填写成绩/分数和赛事，留空会显示“待填写”。
@@ -254,6 +255,7 @@ export const marathonResults = [
   { date: "2026.10.18", event: "西安马拉松", time: "02:58:22", tag: "⏱️", bib: "A26994" },
   { date: "2026.11.01", event: "杭州马拉松", time: "03:09:23", bib: "B05236" },
   { date: "2026.11.15", event: "长沙马拉松", time: "03:14:30", bib: "A60211" },
+  { date: "2026.12.06", event: "上海马拉松", time: "03:19:33" },
 ];
 
 // 半程马拉松（只收城市赛事，公园赛不放）。陈列馆“完赛档案”切到半马时显示。
@@ -375,7 +377,6 @@ export const hoodToCoastRaces = [
 // 第一项是“下一站”，会显示在地图顶部的卡片里；省会赛事还会在地图上以空心点 + 日期标出，
 // 港澳按省会处理（已在 capitals 里）；其他非省会城市只出现在卡片里。跑完省会赛事后把它移到 completedMarathons 即可。
 export const plannedMarathons = [
-  { city: "上海", date: "2026.12.05" },
   { city: "南宁", date: "2026.12.20" },
   { city: "香港", date: "2027.01.17" },
 ];
